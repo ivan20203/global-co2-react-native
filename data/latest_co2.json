@@ -1,6 +1,6 @@
 {
-  "ppm": 428.59,
-  "timestamp": "2026-12-24T00:00:00Z",
-  "source": "https://gmd-int.cmdl.noaa.gov/ccgg/trends/gl_trend.html",
-  "updated_at": "2026-12-26T11:24:31.126Z"
+  "ppm": 428.6,
+  "timestamp": "2026-12-25T00:00:00Z",
+  "source": "https://gml.noaa.gov/ccgg/trends/gl_trend.html?simple=True",
+  "updated_at": "2026-12-27T11:32:52.412Z"
 }
