@@ -1,6 +1,6 @@
 {
-  "ppm": 427,
-  "timestamp": "2026-10-01T00:00:00Z",
-  "source": "https://science.nasa.gov/earth/explore/earth-indicators/carbon-dioxide/",
-  "updated_at": "2026-12-29T13:15:27.558Z"
+  "ppm": 428.64,
+  "timestamp": "2026-12-29T00:00:00Z",
+  "source": "https://gmd-prod.cmdl.noaa.gov/ccgg/trends/gl_trend.html",
+  "updated_at": "2026-12-30T12:30:07.225Z"
 }
